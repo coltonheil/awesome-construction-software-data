@@ -1,0 +1,11 @@
+name: "Room Scanner"
+description: "Create measured floor plans on an iPhone or iPad by scanning a room with LiDAR, entering wall lengths or tracing a sketch."
+source_url: "https://roomscanner.app/"
+category: "Field & Site Apps"
+tags:
+  - "freemium"
+  - "mobile"
+  - "field"
+featured: false
+markdown: "## Overview\n\nOn a site visit, scan a room with LiDAR on a supported iPhone or iPad. On other devices, enter wall lengths manually or trace an existing sketch. Add doors and windows, then switch between the measured floor plan and a 3D view to check the layout.\n\n## Pricing\n\nFree to start. Sharing a PDF requires Pro or an available rewarded ad. DXF and SVG exports require Pro.\n\n## Links\n\n- Website: <https://roomscanner.app/>"
+updated_at: "2026-12-28 22:42"

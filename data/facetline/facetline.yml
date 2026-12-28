@@ -1,0 +1,11 @@
+name: "Facetline"
+description: "Free Windows tool that checks an IFC model against IDS requirements on your computer and shows the failed rule next to the exported value. Early beta."
+source_url: "https://facetline.onrender.com/"
+category: "BIM & Design Coordination"
+tags:
+  - "bim"
+  - "ifc"
+  - "desktop"
+featured: false
+markdown: "## Overview\n\nFacetline checks an IFC export against an IDS file with IfcTester and shows, for each failure, the specification, the expected rule and the value found in the model. Checking runs on your own computer.\n\n## Features\n\n- HTML and JSON reports\n- Comparison of two compatible exports, to see which failures are new or no longer reported\n- A Revit 2025 command that tries to select the matching element\n\n## Limits\n\n- Early beta, first released in December 2026 as IDS Explainer\n- The Revit command has not been tested inside Revit\n- No automatic fixes, and the checker is not certified\n- Needs Windows, Revit 2025 and a separately installed Python\n- The download has no declared open-source license\n\n## Pricing\n\nFree, with an optional one-time contribution.\n\n## Links\n\n- Website: <https://facetline.onrender.com/>\n- Download: <https://github.com/jjurcys/ids-explainer/releases>\n"
+updated_at: "2026-12-28 12:03"

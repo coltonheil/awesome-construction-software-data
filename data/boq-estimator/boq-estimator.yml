@@ -1,0 +1,16 @@
+name: "BOQ Estimator"
+description: "Browser tool that turns bill of quantities PDFs, scans and Excel sheets into Excel workbooks with live formulas and checks the arithmetic of each line. It also compares subcontractor quotes and audits AIA G702/G703 pay applications."
+source_url: "https://boqtoexcel.com/"
+category: "Estimating & Takeoff"
+tags:
+  - "estimating"
+  - "construction-estimating"
+  - "conversion"
+  - "pdf"
+  - "browser-based"
+  - "freemium"
+  - "free-plan"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/boqtoexcel.com.ico"
+markdown: "## Overview\n\nBOQ Estimator converts digital or scanned bill of quantities PDFs, Bluebeam schedules and Excel sheets into workbooks with live formulas. It is made for quantity surveyors, estimators, general contractors and project accountants.\n\n## Features\n\n- Checks Qty x Rate on every line and the carried-forward subtotals\n- Click a value to highlight its place on the source PDF page\n- Compares 1 to 8 subcontractor quotes against the bill\n- Carries prior rates onto a reissued bill\n- Levels 2 to 8 US lump-sum bids by scope\n- Audits AIA G702/G703 pay applications: arithmetic, overbilling, retainage and continuity with the prior application\n\n## Limits\n\n- Does not read legacy .xls, password-locked or macro-locked sheets\n- PDF and scan pages are read by cloud AI; unprotected Excel and CSV files stay in the browser\n\n## Pricing\n\nFree for unprotected .xlsx and .csv files, templates and samples, plus 5 PDF or scan pages after signing in by email. One-time packs: $29 for 8 audits (up to 320 pages), $79 for 30 and $199 for 100. Packs do not expire.\n\n## Links\n\n- Website: <https://boqtoexcel.com/>\n- Pricing: <https://boqtoexcel.com/pricing>\n"
+updated_at: "2026-12-30 08:13"
